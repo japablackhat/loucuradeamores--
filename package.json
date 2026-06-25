@@ -1,0 +1,16 @@
+{
+  "name": "bot-tg",
+  "version": "1.0.0",
+  "description": "Telegram Admin Auto Reply",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "auth": "node scripts/telegramAuth.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "input": "^1.0.1",
+    "telegram": "^2.26.22"
+  }
+}
